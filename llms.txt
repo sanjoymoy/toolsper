@@ -1,0 +1,57 @@
+# Toolsper (https://toolsper.com)
+
+> Toolsper is a fast, privacy-first collection of 134 free browser-based online utilities covering text editing, code & data formatting, Unicode font styles, ebook reading/creation, emojis, and career/image tools. Every tool runs 100% client-side with zero server uploads.
+
+## Core Pages
+- [Homepage](https://toolsper.com/): Overview and directory of all 134 free tools
+- [Full Tool Index](https://toolsper.com/llms-full.txt): Complete markdown catalog of all 134 tools
+- [XML Sitemap](https://toolsper.com/sitemap.xml): Search engine XML sitemap
+- [About Toolsper](https://toolsper.com/about/): Architecture and privacy-first design
+- [Privacy Policy](https://toolsper.com/privacy-policy/): Local browser processing and privacy details
+
+## Popular Utilities
+
+- [Case Converter](https://toolsper.com/case-converter/): Switch text between Sentence case, UPPER CASE, lower case, Title Case, camelCase, snake_case, and more.
+- [Letter & Character Removal Tool](https://toolsper.com/letter-character-removal-tool/): Strip custom letters, digits, punctuation, symbols, spaces, or HTML tags from any text instantly.
+- [Word & Character Counter](https://toolsper.com/word-counter/): Count words, characters, sentences, paragraphs, reading time, and top keyword density live.
+- [JSON Formatter & Validator](https://toolsper.com/json-formatter/): Beautify, minify, validate, and sort keys in JSON payloads with clear error messages.
+- [QR Code Generator](https://toolsper.com/qr-code-generator/): Create crisp, downloadable PNG QR codes for URLs, text, emails, or Wi-Fi info.
+- [Photo & Signature Resizer](https://toolsper.com/photo-signature-resizer/): Resize photos & signatures to 300×300 (100KB), 300×80 (60KB), Passport, or custom KB limits.
+- [Text & Markdown to EPUB Creator](https://toolsper.com/text-to-epub-converter/): Turn manuscripts, blog posts, or plain text into a real downloadable .epub ebook locally.
+- [Online Ebook Reader](https://toolsper.com/ebook-reader/): Open and read EPUB, TXT, and Markdown ebooks cleanly inside your browser with dark mode.
+- [All Emojis Copy & Paste Hub](https://toolsper.com/emojis/): Browse, search, and copy 500+ Unicode emojis across all 9 categories with one click.
+- [Unicode Text Converter](https://toolsper.com/unicode-text-converter/): Convert any phrase into 15 distinct Unicode styles simultaneously with one-click copy.
+## Ebook Tools
+
+- [Online Ebook Reader (EPUB / TXT / MD)](https://toolsper.com/ebook-reader/): Open and read EPUB, TXT, and Markdown ebooks cleanly inside your browser with dark mode.
+- [Text & Markdown to EPUB Creator](https://toolsper.com/text-to-epub-converter/): Turn manuscripts, blog posts, or plain text into a real downloadable .epub ebook locally.
+- [EPUB to TXT Extractor](https://toolsper.com/epub-to-txt-converter/): Extract clean, readable plain text from any DRM-free EPUB ebook directly in your browser.
+- [EPUB to HTML Converter](https://toolsper.com/epub-to-html-converter/): Convert any DRM-free EPUB book into a clean single-file HTML document in seconds.
+- [Ebook Read Aloud (Text-to-Speech)](https://toolsper.com/ebook-text-to-speech/): Listen to ebooks, chapters, or articles read aloud using native browser speech voices.
+- [EPUB Metadata & Cover Inspector](https://toolsper.com/epub-metadata-viewer/): Inspect EPUB title, author, publisher, language, ISBN, chapter count, word count, and cover.
+- [Reading Time & Page Estimator](https://toolsper.com/ebook-reading-time-calculator/): Estimate total reading hours, print page count, average chapters, and book length tier.
+- [Ebook Chapter Splitter](https://toolsper.com/ebook-chapter-splitter/): Auto-split long manuscripts by # heading or 'Chapter' label and download individual files.
+## Emoji Categories
+
+- [All Emojis (Copy & Paste Hub)](https://toolsper.com/emojis/): Browse, search, and copy 500+ Unicode emojis across all 9 categories with one click.
+- [Smileys & Emotion](https://toolsper.com/emoji-smileys-emotion/): Copy laughing, smiling, heart-eyes, thinking, crying, cool, and expressive face emojis.
+- [People & Body](https://toolsper.com/emoji-people-body/): Copy hand gestures, thumbs up, clapping, prayer, waving, professions, and people emojis.
+- [Animals & Nature](https://toolsper.com/emoji-animals-nature/): Copy cute pets, wildlife, flowers, trees, sun, moon, weather, and rainbow emojis.
+- [Food & Drink](https://toolsper.com/emoji-food-drink/): Copy fruits, pizza, burgers, ramen, desserts, coffee, tea, and celebration drink emojis.
+- [Travel & Places](https://toolsper.com/emoji-travel-places/): Copy airplane, rocket, car, train, globe, landmark, building, and clock emojis.
+- [Activities & Events](https://toolsper.com/emoji-activities/): Copy sports, cricket, soccer, gaming, trophies, medals, music, art, and party emojis.
+- [Objects & Tech](https://toolsper.com/emoji-objects/): Copy phone, laptop, book, camera, lock, key, money, pencil, and tool emojis.
+- [Symbols & Signs](https://toolsper.com/emoji-symbols/): Copy colored hearts, checkmarks, crosses, arrows, warning signs, 100, and copyright symbols.
+- [Flags](https://toolsper.com/emoji-flags/): Copy Bangladesh, USA, UK, Canada, India, Saudi Arabia, UAE, Japan, and global flag emojis.
+## Career & Image Tools
+
+- [Case Converter](https://toolsper.com/case-converter/): Switch text between Sentence case, UPPER CASE, lower case, Title Case, camelCase, snake_case, and more.
+- [Word & Character Counter](https://toolsper.com/word-counter/): Count words, characters, sentences, paragraphs, reading time, and top keyword density live.
+- [Fancy Font Generator](https://toolsper.com/fancy-font-generator/): Generate 15+ copy-paste Unicode font styles for Instagram, Facebook, TikTok, X, and bios.
+- [Secure Password Generator](https://toolsper.com/password-generator/): Generate strong, cryptographically random passwords with entropy meter and ambiguous-char filter.
+- [Photo & Signature Resizer](https://toolsper.com/photo-signature-resizer/): Resize photos & signatures to 300×300 (100KB), 300×80 (60KB), Passport, or custom KB limits.
+- [Exact Age Calculator](https://toolsper.com/age-calculator/): Calculate exact age in years, months, and days on any reference date for job eligibility or birthdays.
+- [Bijoy ↔ Unicode Converter](https://toolsper.com/bijoy-to-unicode/): Convert Bengali text between Bijoy (ANSI / SutonnyMJ) and Unicode (Avro / web) instantly.
+- [Image to PDF & Compressor](https://toolsper.com/image-to-pdf/): Merge multiple JPG/PNG/WebP images into one compressed A4 PDF right inside your browser.
+- [Typing Speed Test (WPM)](https://toolsper.com/typing-speed-test/): Measure typing speed (WPM), accuracy percentage, and errors with 15s, 30s, 60s, or 120s tests.
+- [Salary, Tax & VAT/GST Calculator](https://toolsper.com/salary-tax-calculator/): Estimate net take-home pay (annual/monthly/weekly) and add or remove VAT/GST instantly.

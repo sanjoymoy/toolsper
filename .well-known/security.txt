@@ -1,0 +1,4 @@
+Contact: mailto:security@toolsper.com
+Expires: 2027-12-25T23:59:59Z
+Preferred-Languages: en, bn
+Canonical: https://toolsper.com/.well-known/security.txt

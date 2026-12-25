@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://toolsper.com/sitemap.xml
+# AI / LLM Index: https://toolsper.com/llms.txt
