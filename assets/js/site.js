@@ -6,10 +6,22 @@
 (function () {
   "use strict";
 
+  function pushEvent(name, params) {
+    try {
+      window.dataLayer = window.dataLayer || [];
+      var payload = { event: name, tool_path: window.location.pathname };
+      if (params) {
+        Object.keys(params).forEach(function (k) { payload[k] = params[k]; });
+      }
+      window.dataLayer.push(payload);
+    } catch (e) {}
+  }
+
   // Theme Toggle
-  function applyTheme(theme) {
+  function applyTheme(theme, track) {
     document.documentElement.setAttribute("data-theme", theme);
     try { localStorage.setItem("tf_theme", theme); } catch (e) {}
+    if (track) pushEvent("theme_switch", { theme: theme });
     var btn = document.getElementById("theme-toggle");
     if (btn) {
       btn.setAttribute("aria-label", theme === "dark" ? "Switch to off-white light mode" : "Switch to dark mode");
@@ -27,7 +39,7 @@
     if (themeBtn) {
       themeBtn.addEventListener("click", function () {
         var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-        applyTheme(next);
+        applyTheme(next, true);
       });
     }
 
@@ -125,7 +137,15 @@
         var empty = document.getElementById("no-results");
         if (empty) empty.style.display = shown > 0 ? "none" : "block";
       }
-      searchInput.addEventListener("input", runHomeSearch);
+      var searchTimer;
+      searchInput.addEventListener("input", function () {
+        runHomeSearch();
+        clearTimeout(searchTimer);
+        var term = searchInput.value.trim();
+        if (term.length >= 2) {
+          searchTimer = setTimeout(function () { pushEvent("tool_search", { search_term: term }); }, 750);
+        }
+      });
       try {
         var qp = new URLSearchParams(window.location.search).get("q");
         if (qp) { searchInput.value = qp; runHomeSearch(); }
@@ -158,6 +178,7 @@
       }
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(function () {
+          pushEvent("tool_copy");
           window.TF.toast(label || "Copied to clipboard!");
         }).catch(function () {
           fallbackCopy(text, label);
@@ -167,6 +188,7 @@
       }
     },
     downloadText: function (filename, content, mime) {
+      pushEvent("tool_download", { file_name: filename });
       var blob = new Blob([content], { type: mime || "text/plain;charset=utf-8" });
       var url = URL.createObjectURL(blob);
       var a = document.createElement("a");
@@ -212,6 +234,7 @@
     ta.select();
     try {
       document.execCommand("copy");
+      pushEvent("tool_copy");
       window.TF.toast(label || "Copied to clipboard!");
     } catch (e) {
       window.TF.toast("Press Ctrl+C to copy");
